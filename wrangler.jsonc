@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ders-takip",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": {
+    // Push sunucularina gonderen olarak bildirilen adres.
+    "VAPID_SUBJECT": "https://ders-takip.ders-takip.workers.dev"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "ders-takip", "database_id": "49d718d9-e830-4fd1-8dbc-6f7750cfc9eb", "migrations_dir": "migrations" }
+  ]
+}

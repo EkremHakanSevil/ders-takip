@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+.dev.vars
+# scripts/stamp.mjs uretir
+public/shell.js
