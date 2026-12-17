@@ -19,7 +19,7 @@ beforeEach(async () => {
   const server = makeServer();
   db = server.DB;
   phone = server.browser();
-  await phone.signup("ekrem");
+  await phone.signup("ogrenci");
   await phone.call("PUT", "/api/device", { subscription: subscription() });
   sent = [];
 });
