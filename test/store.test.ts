@@ -10,7 +10,7 @@ beforeEach(() => { server = makeServer(); clock = 1_000_000; });
 
 async function phone(first = false) {
   const b = server.browser();
-  await (first ? b.signup("ekrem") : b.login("ekrem"));
+  await (first ? b.signup("ogrenci") : b.login("ogrenci"));
   const net = { down: false, before: null as null | (() => void) };
   const storage = memory();
   const make = () => createStore({
@@ -24,7 +24,7 @@ async function phone(first = false) {
     },
   });
   const store = make();
-  store.signIn("ekrem");
+  store.signIn("ogrenci");
   return { store, net, make };
 }
 
@@ -88,7 +88,7 @@ describe("cihazdaki kopya", () => {
     a.store.set({ term: 1 });
     a.store.signOut();
     expect(a.store.username()).toBeNull();
-    a.store.signIn("ekrem");
+    a.store.signIn("ogrenci");
     expect(a.store.records()).toEqual({ term: 1 });
     a.store.signIn("baska");
     expect(a.store.records()).toEqual({});

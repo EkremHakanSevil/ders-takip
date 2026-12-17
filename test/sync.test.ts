@@ -7,8 +7,8 @@ beforeEach(async () => {
   s = makeServer();
   a = s.browser();
   b = s.browser();
-  await a.signup("ekrem");
-  await b.login("ekrem");
+  await a.signup("ogrenci");
+  await b.login("ogrenci");
 });
 const rec = (key: string, value: unknown, at: number) => ({ key, value, at });
 
